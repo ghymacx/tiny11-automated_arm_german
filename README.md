@@ -24,8 +24,8 @@
 
 ## 📊 Project Stats
 
-- **📦 Total Downloads**: 337880 (and growing!)
-- **🌍 Active Users**: 337880 worldwide
+- **📦 Total Downloads**: 339086 (and growing!)
+- **🌍 Active Users**: 339086 worldwide
 - **✅ Build Success Rate**: 100%
 - **⏱️ Average Build Time**: ~30-50 minutes
 - **💾 ISO Size Reduction**: Up to 50% smaller (Windows 11 25H2)
